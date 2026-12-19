@@ -80001,4 +80001,3 @@ const WEATHER_DATA = [
         "wind_speed_kmh":  19.95
     }
 ];
-
